@@ -1,1 +1,24 @@
-Welcome to the aether-publishing wiki!
+Aether Publishing is a Statamic add-on that holds the save-time publishing workflow for UAMS sites. When an entry saves, it keeps the entry's published state in step with the `status_and_visibility` field, and it publishes and unpublishes entries on their scheduled dates.
+
+This wiki holds the documentation: a walkthrough, a task guide, the reference, and troubleshooting. The [README](https://github.com/UAMS-Web/aether-publishing#readme) keeps an overview, the requirements and installation.
+
+## Getting started
+
+*   [Installation (README)](https://github.com/UAMS-Web/aether-publishing#installation): add the package to a Statamic install.
+*   [Walkthrough](Walkthrough): a first scheduled publish, from a new install to a published entry.
+
+## Guides
+
+*   [Schedule a collection](Schedule-a-collection): make one collection's entries publish and unpublish on a schedule.
+
+## Troubleshooting
+
+*   [Troubleshooting](Troubleshooting): one entry per symptom, with its cause and fix.
+
+## Reference
+
+*   [Reference](Reference): statuses, fields, settings, permissions and log messages.
+
+## Project
+
+*   [Project](Project): where the add-on is developed and how to report a problem.
