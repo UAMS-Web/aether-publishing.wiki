@@ -14,7 +14,7 @@ Some collections need entries to go live, or come down, at a time an editor choo
 
 4.  To hold an entry back until `publish_at`, turn its Published switch off.
 
-5.  Set the times and save. Only a user who may publish the collection can set or change them. Another user's change is put back, except that clearing `publish_at` is kept.
+5.  Set the times and save. Only a user who [may publish the entry](Reference#permissions) can set or change them. Another user's change is put back, except that clearing `publish_at` is kept.
 
 ## What happens when a time passes
 
